@@ -1,0 +1,16 @@
+{
+  "displayName": "Slack GIF 制作器",
+  "shortDescription": "制作尺寸适合 Slack 的精美 GIF 动图",
+  "longDescription": "使用可复用的 Python 辅助工具设计并渲染 Slack GIF 动图，涵盖帧绘制、缓动、构图、尺寸、时长和文件大小验证。提供具体的优化建议，无需连接 Slack API。",
+  "developerName": "Anthropic；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "用这段简短序列制作一个适合 Slack 的 GIF 动图，并优化文件大小。",
+    "制作一个带平滑缓动的循环反应 GIF，并验证其尺寸和时长。"
+  ],
+  "skillOverrides": {
+    "slack-gif-creator": {
+      "displayName": "Slack GIF 制作器",
+      "description": "制作尺寸适合 Slack 的精美 GIF 动图"
+    }
+  }
+}

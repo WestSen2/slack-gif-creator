@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "slack-gif-creator",
+  "version": "0.1.0",
+  "description": "Create animated GIFs optimized for Slack with reusable drawing, easing, composition, and validation tools.",
+  "keywords": [
+    "Slack",
+    "GIF",
+    "animation",
+    "Python",
+    "Pillow"
+  ],
+  "author": "Anthropic; Kimi port by WestSen2",
+  "license": "Apache-2.0",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Slack GIF Creator",
+    "shortDescription": "Create polished animated GIFs sized for Slack",
+    "longDescription": "Design and render animated GIFs for Slack using reusable Python helpers for frames, easing, composition, dimensions, duration, and file-size validation. Includes concrete optimization guidance and does not require a Slack API connection.",
+    "developerName": "Anthropic; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+    "iconUrl": "",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Create a Slack-friendly animated GIF with this short sequence and optimize its file size.",
+      "Build a looping reaction GIF with smooth easing and validate its dimensions and duration."
+    ],
+    "skillOverrides": {
+      "slack-gif-creator": {
+        "displayName": "Slack GIF 制作器",
+        "description": "Create polished animated GIFs sized for Slack"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
