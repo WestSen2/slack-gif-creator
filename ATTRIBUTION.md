@@ -16,8 +16,8 @@ No upstream NOTICE file was present at the specified commit, so no NOTICE file h
 
 - Generated the skill-only plugin scaffold with Kimi's official `create_plugin.py` through the workspace's `scaffold_selected.py`, limited to `slack-gif-creator`.
 - Replaced the generated `SKILL.md` stub with an adapted version of the upstream GIF workflow for Kimi Work and Kimi Code.
-- Kept only the supported `name` and `description` frontmatter fields. The upstream `license` frontmatter field was removed, while the full license remains at the repository root.
-- Added local runtime instructions, relative file references, `python3` invocation, output handling, validation guidance, and an explicit prohibition on automatic dependency installation.
+- Kept only the supported `name` and `description` frontmatter fields. The upstream `license` frontmatter field was removed, while the full license remains at the repository root and alongside `SKILL.md` for standalone installations.
+- Added local runtime instructions, skill-local attribution and license copies, relative file references, `python3` invocation, output handling, validation guidance, and an explicit prohibition on automatic dependency installation.
 - Preserved the Slack sizing guidance, drawing advice, animation techniques, optimization workflow, and utility examples.
 - Copied all four files under `core/` and `requirements.txt` from the specified upstream commit without modifying their contents.
 - Added this attribution file, `README.md`, the generated plugin manifest, and a complete Simplified Chinese localization.

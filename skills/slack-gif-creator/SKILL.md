@@ -7,7 +7,7 @@ description: Create animated GIFs optimized for Slack with reusable drawing, eas
 
 Create polished animated GIFs locally with Pillow and the bundled Python helpers. This skill works in Kimi Work and Kimi Code without a Slack API connection.
 
-Adapted from Anthropic's Apache-2.0 skill. See `../../ATTRIBUTION.md` and `../../LICENSE.txt`.
+Adapted from Anthropic's Apache-2.0 skill. See `ATTRIBUTION.md` and `LICENSE.txt` in this skill directory. These notices travel with standalone installations.
 
 ## Runtime workflow
 
@@ -18,7 +18,7 @@ Adapted from Anthropic's Apache-2.0 skill. See `../../ATTRIBUTION.md` and `../..
    python3 -c "import PIL, imageio, numpy"
    ```
 
-3. If anything is missing, do not install packages automatically. Tell the user which import failed and point them to the optional setup in `../../README.md`.
+3. If anything is missing, do not install packages automatically. Tell the user which import failed and that the dependencies listed in `requirements.txt` must be installed manually in the chosen Python environment before rendering. Ask before changing an environment.
 4. Run rendering commands from this skill's directory so imports such as `core.gif_builder` resolve. Invoke every Python script with `python3`. For a standalone script located elsewhere, add this skill directory to Python's module search path rather than copying or editing `core/`.
 5. Save the finished GIF in the user's workspace or requested output directory. Do not leave temporary frames or render scripts in the skill package.
 6. Validate the result with `core/validators.py`, then report its path, dimensions, frame count, duration, and file size.

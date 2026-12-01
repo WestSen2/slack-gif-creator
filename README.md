@@ -9,6 +9,7 @@ The skill runs locally. It does not connect to Slack or require Slack credential
 - `skills/slack-gif-creator/SKILL.md`: Kimi Work and Kimi Code workflow
 - `skills/slack-gif-creator/core/`: upstream drawing, easing, GIF building, and validation helpers
 - `skills/slack-gif-creator/requirements.txt`: upstream Python requirements
+- `skills/slack-gif-creator/ATTRIBUTION.md` and `skills/slack-gif-creator/LICENSE.txt`: notices retained in standalone installations
 - `locales/zh-CN.json`: Simplified Chinese localization
 - `ATTRIBUTION.md`: exact source, commit, and porting changes
 - `LICENSE.txt`: complete Apache License 2.0 text
