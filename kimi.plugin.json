@@ -29,7 +29,7 @@
     ],
     "skillOverrides": {
       "slack-gif-creator": {
-        "displayName": "Slack GIF 制作器",
+        "displayName": "Slack GIF Creator",
         "description": "Create polished animated GIFs sized for Slack"
       }
     }
